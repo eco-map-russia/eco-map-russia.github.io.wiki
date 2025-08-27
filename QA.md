@@ -14,3 +14,6 @@
 [test_case_login-002.md](https://github.com/user-attachments/files/21899385/test_case_login-002.md),
 [test_case_login-003.md](https://github.com/user-attachments/files/21899386/test_case_login-003.md),
 [test_case_login-004.md](https://github.com/user-attachments/files/21899387/test_case_login-004.md)
+
+Результат нагрузочного тестирования эндпоинта /api/v1/map/layer/water
+[aggregate_report_2025.08.27.csv](https://github.com/user-attachments/files/22007310/aggregate_report_2025.08.27.csv)
