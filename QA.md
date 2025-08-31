@@ -35,6 +35,16 @@
 [test_case_air_quality-001.md](https://github.com/user-attachments/files/22068722/test_case_air_quality-001.md)
 [test_case_air_quality-002.md](https://github.com/user-attachments/files/22068723/test_case_air_quality-002.md)
 
+### Личный кабинет пользователя test cases
+Тест кейсы по получению данных о пользователе
+[test_case_get_profile-001.md](https://github.com/user-attachments/files/22068776/test_case_get_profile-001.md)
+[test_case_get_profile-002.md](https://github.com/user-attachments/files/22068777/test_case_get_profile-002.md)
+
+тест кейсы по редактированию профиля
+[test_case_me_patch-001.md](https://github.com/user-attachments/files/22068792/test_case_me_patch-001.md)
+[test_case_me_patch-002.md](https://github.com/user-attachments/files/22068795/test_case_me_patch-002.md)
+[test_case_me_patch-003.md](https://github.com/user-attachments/files/22068796/test_case_me_patch-003.md)
+
 
 ### Load tests
 Результат нагрузочного тестирования эндпоинта /api/v1/map/layer/water
